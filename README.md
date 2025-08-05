@@ -1,0 +1,2 @@
+# proyectoSena
+Repositorio curso sena
